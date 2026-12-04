@@ -89,7 +89,25 @@ for (const [index, { groupId, artifactId, packageId }] of artifacts.entries()) {
   }
 }
 
-await writeFile(OUTPUT_FILE, JSON.stringify(result, null, 2) + '\n');
+const SUFFIX_MULTIPLIERS = { k: 1e3, m: 1e6, b: 1e9, g: 1e9, t: 1e12 };
+
+// parses human-readable download counts like "300/month", "469K/month" or "1.2M/month", returns -1 if not parseable
+function parseDownloadCount(downloads) {
+  const match = /^\s*([\d.,]+)\s*([kmbgt])?/i.exec(downloads ?? '');
+  if (!match) {
+    return -1;
+  }
+  const value = Number.parseFloat(match[1].replace(/,/g, ''));
+  const multiplier = match[2] ? SUFFIX_MULTIPLIERS[match[2].toLowerCase()] : 1;
+  return Number.isNaN(value) ? -1 : value * multiplier;
+}
+
+const sortedResult = Object.fromEntries(
+  Object.entries(result).sort(([keyA, a], [keyB, b]) =>
+    parseDownloadCount(b.downloads) - parseDownloadCount(a.downloads) || keyA.localeCompare(keyB))
+);
+
+await writeFile(OUTPUT_FILE, JSON.stringify(sortedResult, null, 2) + '\n');
 
 const averageMs = artifacts.length > 0 ? totalMs / artifacts.length : 0;
 console.log(`Fetched ${artifacts.length - failed.length}/${artifacts.length} artifact(s) successfully: total ${formatDuration(totalMs)}, average ${formatDuration(averageMs)} per call`);
