@@ -1,0 +1,4 @@
+[
+  { "groupId": "io.wcm", "artifactId": "io.wcm.testing.aem-mock.core", "packageId": "8c692600-5048-4e48-be0c-9f0f4bfc1d1a" },
+  { "groupId": "io.wcm", "artifactId": "io.wcm.caconfig.editor", "packageId": "79af4ae2-4bec-4135-b9e5-1b5924ef28fd" }
+]
