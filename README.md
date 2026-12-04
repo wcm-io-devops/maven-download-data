@@ -21,7 +21,7 @@ The JSON file is keyed by `groupId:artifactId`:
 
 ```json
 {
-  "io.wcm:io.wcm.caconfig.editor": {
+  "io.wcm:io.wcm.testing.aem-mock.core": {
     "downloads": "101K/month",
     "lastUpdated": "2026-12-04T16:03:27.371Z"
   }
@@ -33,21 +33,21 @@ The JSON file is keyed by `groupId:artifactId`:
 Use the [dynamic JSON badge](https://shields.io/badges/dynamic-json-badge) with:
 
 * `url`: `https://devops.wcm.io/maven-download-data/artifact-download-data.json`
-* `query`: `$['io.wcm:io.wcm.caconfig.editor'].downloads` (bracket notation is required as the key contains dots)
+* `query`: `$['io.wcm:io.wcm.testing.aem-mock.core'].downloads` (bracket notation is required as the key contains dots)
 * `label`: e.g. `downloads`
 
 Both `url` and `query` have to be URL-encoded:
 
 ```
-https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.caconfig.editor'%5D.downloads&label=downloads
+https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.testing.aem-mock.core'%5D.downloads&label=downloads
 ```
 
 Markdown:
 
 ```markdown
-![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.caconfig.editor'%5D.downloads&label=downloads)
+![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.testing.aem-mock.core'%5D.downloads&label=downloads)
 ```
 
 Result:
 
-![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.caconfig.editor'%5D.downloads&label=Maven+Downloads)
+![Maven Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdevops.wcm.io%2Fmaven-download-data%2Fartifact-download-data.json&query=%24%5B'io.wcm%3Aio.wcm.testing.aem-mock.core'%5D.downloads&label=downloads)
