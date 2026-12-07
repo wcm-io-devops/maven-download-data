@@ -1,162 +1,162 @@
 {
   "io.wcm.maven:io.wcm.maven.aem-dependencies": {
-    "downloads": "574K/month",
-    "lastUpdated": "2026-12-04T16:57:50.220Z"
+    "downloads": "543K/month",
+    "lastUpdated": "2026-12-07T14:32:46.921Z"
   },
   "io.wcm:io.wcm.testing.aem-mock.core": {
-    "downloads": "469K/month",
-    "lastUpdated": "2026-12-04T16:56:58.999Z"
+    "downloads": "444K/month",
+    "lastUpdated": "2026-12-07T14:31:44.387Z"
   },
   "io.wcm.maven:io.wcm.maven.global-parent": {
-    "downloads": "444K/month",
-    "lastUpdated": "2026-12-04T16:57:55.080Z"
+    "downloads": "418K/month",
+    "lastUpdated": "2026-12-07T14:32:52.764Z"
   },
   "io.wcm.maven:io.wcm.maven.aem-global-parent": {
-    "downloads": "429K/month",
-    "lastUpdated": "2026-12-04T16:57:53.161Z"
+    "downloads": "405K/month",
+    "lastUpdated": "2026-12-07T14:32:49.368Z"
   },
   "io.wcm:io.wcm.caconfig.editor": {
-    "downloads": "101K/month",
-    "lastUpdated": "2026-12-04T16:55:04.503Z"
+    "downloads": "96K/month",
+    "lastUpdated": "2026-12-07T14:29:38.258Z"
   },
   "io.wcm:io.wcm.caconfig.extensions": {
-    "downloads": "98K/month",
-    "lastUpdated": "2026-12-04T16:55:13.212Z"
+    "downloads": "93K/month",
+    "lastUpdated": "2026-12-07T14:29:50.075Z"
   },
   "io.wcm:io.wcm.sling.commons": {
-    "downloads": "50K/month",
-    "lastUpdated": "2026-12-04T16:56:42.565Z"
+    "downloads": "47K/month",
+    "lastUpdated": "2026-12-07T14:31:27.396Z"
   },
   "io.wcm:io.wcm.sling.models": {
-    "downloads": "30K/month",
-    "lastUpdated": "2026-12-04T16:56:50.466Z"
+    "downloads": "27K/month",
+    "lastUpdated": "2026-12-07T14:31:36.170Z"
   },
   "io.wcm.maven:io.wcm.maven.aem-cloud-dependencies": {
-    "downloads": "23K/month",
-    "lastUpdated": "2026-12-04T16:57:45.553Z"
+    "downloads": "22K/month",
+    "lastUpdated": "2026-12-07T14:32:40.097Z"
   },
   "io.wcm:io.wcm.wcm.commons": {
-    "downloads": "20K/month",
-    "lastUpdated": "2026-12-04T16:57:06.250Z"
+    "downloads": "19K/month",
+    "lastUpdated": "2026-12-07T14:31:52.239Z"
   },
   "io.wcm:io.wcm.handler.url": {
-    "downloads": "18K/month",
-    "lastUpdated": "2026-12-04T16:55:54.292Z"
+    "downloads": "17K/month",
+    "lastUpdated": "2026-12-07T14:30:36.120Z"
   },
   "io.wcm:io.wcm.wcm.ui.granite": {
-    "downloads": "18K/month",
-    "lastUpdated": "2026-12-04T16:57:36.980Z"
+    "downloads": "17K/month",
+    "lastUpdated": "2026-12-07T14:32:26.265Z"
   },
   "io.wcm:io.wcm.handler.media": {
-    "downloads": "17K/month",
-    "lastUpdated": "2026-12-04T16:55:38.277Z"
+    "downloads": "16K/month",
+    "lastUpdated": "2026-12-07T14:30:18.865Z"
   },
   "io.wcm:io.wcm.handler.commons": {
-    "downloads": "16K/month",
-    "lastUpdated": "2026-12-04T16:55:21.586Z"
+    "downloads": "15K/month",
+    "lastUpdated": "2026-12-07T14:29:58.509Z"
   },
   "io.wcm:io.wcm.handler.link": {
-    "downloads": "16K/month",
-    "lastUpdated": "2026-12-04T16:55:30.042Z"
+    "downloads": "15K/month",
+    "lastUpdated": "2026-12-07T14:30:07.494Z"
   },
   "io.wcm:io.wcm.handler.richtext": {
-    "downloads": "14K/month",
-    "lastUpdated": "2026-12-04T16:55:45.546Z"
+    "downloads": "13K/month",
+    "lastUpdated": "2026-12-07T14:30:28.818Z"
   },
   "io.wcm:io.wcm.wcm.ui.clientlibs": {
-    "downloads": "11K/month",
-    "lastUpdated": "2026-12-04T16:57:28.990Z"
+    "downloads": "10K/month",
+    "lastUpdated": "2026-12-07T14:32:18.076Z"
   },
   "io.wcm.maven.plugins:wcmio-content-package-maven-plugin": {
-    "downloads": "10K/month",
-    "lastUpdated": "2026-12-04T16:58:02.384Z"
+    "downloads": "9K/month",
+    "lastUpdated": "2026-12-07T14:33:00.994Z"
   },
   "io.wcm.devops.conga:io.wcm.devops.conga.generator": {
-    "downloads": "9K/month",
-    "lastUpdated": "2026-12-04T16:57:39.807Z"
+    "downloads": "8K/month",
+    "lastUpdated": "2026-12-07T14:32:30.475Z"
   },
   "io.wcm.devops.conga.plugins:io.wcm.devops.conga.plugins.aem": {
     "downloads": "7K/month",
-    "lastUpdated": "2026-12-04T16:57:41.241Z"
-  },
-  "io.wcm.devops.conga.plugins:io.wcm.devops.conga.plugins.sling": {
-    "downloads": "7K/month",
-    "lastUpdated": "2026-12-04T16:57:42.808Z"
-  },
-  "io.wcm:io.wcm.wcm.core.components": {
-    "downloads": "6K/month",
-    "lastUpdated": "2026-12-04T16:57:13.355Z"
-  },
-  "io.wcm.devops.conga.definitions:io.wcm.devops.conga.definitions.aem": {
-    "downloads": "6K/month",
-    "lastUpdated": "2026-12-04T16:57:40.469Z"
+    "lastUpdated": "2026-12-07T14:32:32.856Z"
   },
   "io.wcm.devops.conga.plugins:io.wcm.devops.conga.plugins.ansible": {
     "downloads": "6K/month",
-    "lastUpdated": "2026-12-04T16:57:41.994Z"
+    "lastUpdated": "2026-12-07T14:32:34.138Z"
+  },
+  "io.wcm.devops.conga.plugins:io.wcm.devops.conga.plugins.sling": {
+    "downloads": "6K/month",
+    "lastUpdated": "2026-12-07T14:32:35.341Z"
+  },
+  "io.wcm:io.wcm.wcm.core.components": {
+    "downloads": "5K/month",
+    "lastUpdated": "2026-12-07T14:32:01.408Z"
+  },
+  "io.wcm.devops.conga.definitions:io.wcm.devops.conga.definitions.aem": {
+    "downloads": "5K/month",
+    "lastUpdated": "2026-12-07T14:32:31.541Z"
   },
   "io.wcm.devops.maven.plugins:eclipse-maven-plugin": {
     "downloads": "5K/month",
-    "lastUpdated": "2026-12-04T16:57:43.428Z"
+    "lastUpdated": "2026-12-07T14:32:36.328Z"
   },
   "io.wcm:io.wcm.wcm.parsys": {
-    "downloads": "4K/month",
-    "lastUpdated": "2026-12-04T16:57:21.367Z"
+    "downloads": "3K/month",
+    "lastUpdated": "2026-12-07T14:32:09.077Z"
   },
   "io.wcm.caravan:io.wcm.caravan.commons.httpclient": {
     "downloads": "3K/month",
-    "lastUpdated": "2026-12-04T16:57:38.237Z"
+    "lastUpdated": "2026-12-07T14:32:27.597Z"
   },
   "io.wcm.maven.plugins:nodejs-maven-plugin": {
     "downloads": "2K/month",
-    "lastUpdated": "2026-12-04T16:57:59.013Z"
+    "lastUpdated": "2026-12-07T14:32:58.386Z"
   },
   "io.wcm.maven.plugins:sling-initial-content-transform-maven-plugin": {
-    "downloads": "854/month",
-    "lastUpdated": "2026-12-04T16:58:01.255Z"
+    "downloads": "794/month",
+    "lastUpdated": "2026-12-07T14:33:00.326Z"
   },
   "io.wcm.maven.plugins:sling-initial-content-json-strip-comments-maven-plugin": {
-    "downloads": "747/month",
-    "lastUpdated": "2026-12-04T16:58:00.147Z"
+    "downloads": "744/month",
+    "lastUpdated": "2026-12-07T14:32:59.427Z"
   },
   "io.wcm.maven.plugins:i18n-maven-plugin": {
-    "downloads": "616/month",
-    "lastUpdated": "2026-12-04T16:57:58.023Z"
+    "downloads": "618/month",
+    "lastUpdated": "2026-12-07T14:32:57.208Z"
   },
   "io.wcm.maven.plugins:cq-maven-plugin": {
-    "downloads": "612/month",
-    "lastUpdated": "2026-12-04T16:57:56.969Z"
+    "downloads": "606/month",
+    "lastUpdated": "2026-12-07T14:32:56.075Z"
   },
   "io.wcm:io.wcm.site-api.processor": {
-    "downloads": "413/month",
-    "lastUpdated": "2026-12-04T16:56:35.145Z"
-  },
-  "io.wcm:io.wcm.site-api.handler": {
-    "downloads": "386/month",
-    "lastUpdated": "2026-12-04T16:56:19.234Z"
+    "downloads": "387/month",
+    "lastUpdated": "2026-12-07T14:31:19.542Z"
   },
   "io.wcm.maven.archetypes:io.wcm.maven.archetypes.aem": {
-    "downloads": "382/month",
-    "lastUpdated": "2026-12-04T16:57:55.691Z"
+    "downloads": "384/month",
+    "lastUpdated": "2026-12-07T14:32:53.792Z"
+  },
+  "io.wcm:io.wcm.site-api.handler": {
+    "downloads": "357/month",
+    "lastUpdated": "2026-12-07T14:31:02.615Z"
   },
   "io.wcm:io.wcm.site-api.generic-edit": {
-    "downloads": "337/month",
-    "lastUpdated": "2026-12-04T16:56:02.452Z"
+    "downloads": "310/month",
+    "lastUpdated": "2026-12-07T14:30:45.258Z"
   },
   "io.wcm:io.wcm.site-api.generic-edit.handler": {
-    "downloads": "311/month",
-    "lastUpdated": "2026-12-04T16:56:11.095Z"
+    "downloads": "282/month",
+    "lastUpdated": "2026-12-07T14:30:54.398Z"
   },
   "io.wcm:io.wcm.site-api.openapi-validator": {
-    "downloads": "301/month",
-    "lastUpdated": "2026-12-04T16:56:26.539Z"
+    "downloads": "269/month",
+    "lastUpdated": "2026-12-07T14:31:11.035Z"
   },
   "io.wcm.maven:io.wcm.maven.aem-cloud-dependencies-mixin-jsonp11": {
-    "downloads": "240/month",
-    "lastUpdated": "2026-12-04T16:57:47.871Z"
+    "downloads": "219/month",
+    "lastUpdated": "2026-12-07T14:32:43.059Z"
   },
   "io.wcm.maven.archetypes:io.wcm.maven.archetypes.aem-confmgmt": {
-    "downloads": "83/month",
-    "lastUpdated": "2026-12-04T16:57:56.251Z"
+    "downloads": "91/month",
+    "lastUpdated": "2026-12-07T14:32:54.947Z"
   }
 }
